@@ -2,6 +2,8 @@
 
 A simple task management application built with Java, featuring an interactive terminal interface and JSON data persistence.
 
+This project was developed to practice fundamental Java concepts, object-oriented programming, file handling, and application organization.
+
 ## Features
 
 - Create and list tasks.
@@ -12,7 +14,11 @@ A simple task management application built with Java, featuring an interactive t
 
 ## Technologies
 
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg)" width="50" alt="Java"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg)" width="50" alt="Maven"/>   \<img src="[https://img.shields.io/badge/Gson-JSON%20Library-4285F4?style=for-the-badge](https://img.shields.io/badge/Gson-JSON%20Library-4285F4?style=for-the-badge)" height="28" alt="Gson"/> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Maven-Build%20Tool-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+  <img src="https://img.shields.io/badge/Gson-JSON%20Library-4285F4?style=for-the-badge" alt="Gson"/>
+</p>
 
 - **Java 21** — Application development.
 - **Maven** — Dependency management.
