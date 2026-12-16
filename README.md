@@ -1,6 +1,6 @@
 # Task Tracker
 
-A simple task management application built with Java, featuring an interactive terminal interface and JSON data persistence.
+A simple task management application built with Java, featuring an interactive terminal interface and JSON data.
 
 This project was developed to practice fundamental Java concepts, object-oriented programming, file handling, and application organization.
 
